@@ -1,0 +1,16 @@
+{
+  "name": "aicommander",
+  "description": "AI Commander plugin for Claude: work on your own remote machines.",
+  "owner": {
+    "name": "Coder AI",
+    "email": "support@coderai.dev"
+  },
+  "plugins": [
+    {
+      "name": "aicommander",
+      "source": "./",
+      "description": "Run commands, manage background jobs, and transfer files on your own remote machines through AI Commander.",
+      "category": "developer-tools"
+    }
+  ]
+}
