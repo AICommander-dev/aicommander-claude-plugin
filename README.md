@@ -1,6 +1,6 @@
 # AI Commander for Claude
 
-![AI Commander icon](./assets/icon.png)
+![AI Commander icon](./.claude-plugin/icon.png)
 
 AI Commander lets Claude work on computers you own: check which machines are
 online, run shell commands, start and watch long-running background jobs, see

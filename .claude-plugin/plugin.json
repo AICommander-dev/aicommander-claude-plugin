@@ -1,10 +1,10 @@
 {
   "name": "aicommander",
   "displayName": "AI Commander",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run commands, manage background jobs, and transfer files on your own remote machines through AI Commander.",
   "author": {
-    "name": "Coder AI",
+    "name": "AI Commander",
     "email": "support@coderai.dev",
     "url": "https://aicommander.dev/"
   },
@@ -18,7 +18,7 @@
     "devops",
     "mcp"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://aicommander.dev/howto/",
   "supportUrl": "https://aicommander.dev/support/",
   "privacyPolicyUrl": "https://aicommander.dev/privacy/",
