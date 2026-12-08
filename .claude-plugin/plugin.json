@@ -1,7 +1,7 @@
 {
   "name": "aicommander",
   "displayName": "AI Commander",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Run commands, manage background jobs, and transfer files on your own remote machines through AI Commander.",
   "author": {
     "name": "AI Commander",
@@ -9,6 +9,7 @@
     "url": "https://aicommander.dev/"
   },
   "homepage": "https://aicommander.dev/howto/",
+  "repository": "https://github.com/AICommander-dev/aicommander-claude-plugin",
   "license": "MIT",
   "keywords": [
     "remote-execution",
